@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30T12:36:55+09:00",
-  "started_at": "2026-11-30T12:36:52+09:00",
+  "updated_at": "2026-12-07T12:41:18+09:00",
+  "started_at": "2026-12-07T12:41:15+09:00",
   "n_themes": 10,
   "n_tickers": 45,
   "theme_order": [
@@ -35,12 +35,12 @@
             "fcf": 0
           },
           "metrics": {
-            "market_cap": 11558160384,
+            "market_cap": 14344709120,
             "revenue_growth": 3.36,
             "revenue_acceleration": 0.8931310025236843,
             "operating_margin": -3.06345,
             "fcf": -120702872,
-            "trailing_pe": 13.570652,
+            "trailing_pe": 17.913294,
             "employees": 1132
           },
           "sector": "Technology",
@@ -63,7 +63,7 @@
             "fcf": 0
           },
           "metrics": {
-            "market_cap": 1096080384,
+            "market_cap": 1277625856,
             "revenue_growth": 23.74,
             "revenue_acceleration": -5.175585854613138,
             "operating_margin": -4.54403,
@@ -91,7 +91,7 @@
             "fcf": 0
           },
           "metrics": {
-            "market_cap": 2880877568,
+            "market_cap": 3614399232,
             "revenue_growth": 0.207,
             "revenue_acceleration": 0.5168917381983098,
             "operating_margin": -14.8743105,
@@ -119,7 +119,7 @@
             "fcf": 0
           },
           "metrics": {
-            "market_cap": 239544208,
+            "market_cap": 416265696,
             "revenue_growth": 8.299,
             "revenue_acceleration": null,
             "operating_margin": -46.17127,
@@ -147,7 +147,7 @@
             "fcf": 0
           },
           "metrics": {
-            "market_cap": 2923939072,
+            "market_cap": 3659208704,
             "revenue_growth": -0.275,
             "revenue_acceleration": -1.2195836631741024,
             "operating_margin": -8.56644,
@@ -166,16 +166,16 @@
           "theme_thesis": "양자우월성 달성 시 IT 패러다임 전환. 첫 상업적 활용 사례가 나오는 종목이 10-100x 가능. 90%는 hype로 끝남.",
           "ticker": "QSI",
           "name": "Quantum-Si",
-          "score": 5,
+          "score": 20,
           "breakdown": {
-            "cap": 5,
+            "cap": 20,
             "revenue_growth": 0,
             "acceleration": 0,
             "margin": 0,
             "fcf": 0
           },
           "metrics": {
-            "market_cap": 191527488,
+            "market_cap": 235124400,
             "revenue_growth": -0.616,
             "revenue_acceleration": -0.29119573126515347,
             "operating_margin": -72.33992,
@@ -209,7 +209,7 @@
             "fcf": 0
           },
           "metrics": {
-            "market_cap": 1428777472,
+            "market_cap": 1461622912,
             "revenue_growth": -0.966,
             "revenue_acceleration": 3.5251308017285377,
             "operating_margin": 90.9945,
@@ -237,7 +237,7 @@
             "fcf": 0
           },
           "metrics": {
-            "market_cap": 222843232,
+            "market_cap": 364652544,
             "revenue_growth": 3.031,
             "revenue_acceleration": -3.8611115516076824,
             "operating_margin": -3.5119102,
@@ -265,12 +265,12 @@
             "fcf": 0
           },
           "metrics": {
-            "market_cap": 1761434240,
+            "market_cap": 1721640576,
             "revenue_growth": -0.259,
             "revenue_acceleration": -1.275677492326766,
             "operating_margin": -0.02772,
             "fcf": -233300000,
-            "trailing_pe": 25.35015,
+            "trailing_pe": 24.777449,
             "employees": 467
           },
           "sector": "Energy",
@@ -293,7 +293,7 @@
             "fcf": 0
           },
           "metrics": {
-            "market_cap": 4071788288,
+            "market_cap": 3858922496,
             "revenue_growth": null,
             "revenue_acceleration": null,
             "operating_margin": -85.870735,
@@ -321,13 +321,13 @@
             "fcf": 0
           },
           "metrics": {
-            "market_cap": 512280288,
+            "market_cap": 462618944,
             "revenue_growth": null,
             "revenue_acceleration": null,
-            "operating_margin": -245.4537,
-            "fcf": -35458040,
+            "operating_margin": -51.529152,
+            "fcf": -40048984,
             "trailing_pe": null,
-            "employees": 36
+            "employees": 78
           },
           "sector": "Industrials",
           "industry": "Specialty Industrial Machinery",
@@ -355,12 +355,12 @@
             "fcf": 10
           },
           "metrics": {
-            "market_cap": 6592615936,
-            "revenue_growth": 0.134,
+            "market_cap": 5440862208,
+            "revenue_growth": 0.122,
             "revenue_acceleration": -0.07822368339179953,
-            "operating_margin": 0.09368,
-            "fcf": 474257632,
-            "trailing_pe": 18.60294,
+            "operating_margin": 0.12537,
+            "fcf": 451397376,
+            "trailing_pe": 21.306122,
             "employees": 3981
           },
           "sector": "Technology",
@@ -383,12 +383,12 @@
             "fcf": 10
           },
           "metrics": {
-            "market_cap": 23463133184,
+            "market_cap": 23826900992,
             "revenue_growth": 0.257,
             "revenue_acceleration": 0.019931557358383388,
             "operating_margin": 0.040939998,
             "fcf": 416861504,
-            "trailing_pe": 483.75003,
+            "trailing_pe": 178.63637,
             "employees": 2300
           },
           "sector": "Industrials",
@@ -411,7 +411,7 @@
             "fcf": 0
           },
           "metrics": {
-            "market_cap": 7131,
+            "market_cap": 3565,
             "revenue_growth": null,
             "revenue_acceleration": null,
             "operating_margin": 0.0,
@@ -444,7 +444,7 @@
             "revenue_acceleration": null,
             "operating_margin": null,
             "fcf": null,
-            "trailing_pe": 32.88123,
+            "trailing_pe": 33.022488,
             "employees": null
           },
           "sector": "",
@@ -473,7 +473,7 @@
             "fcf": 10
           },
           "metrics": {
-            "market_cap": 4075097600,
+            "market_cap": 4115121152,
             "revenue_growth": 0.581,
             "revenue_acceleration": 0.14591467119700136,
             "operating_margin": -0.22708,
@@ -501,7 +501,7 @@
             "fcf": 10
           },
           "metrics": {
-            "market_cap": 1773946112,
+            "market_cap": 1857321600,
             "revenue_growth": 4.137,
             "revenue_acceleration": -0.7420405120359361,
             "operating_margin": -0.15867,
@@ -529,7 +529,7 @@
             "fcf": 0
           },
           "metrics": {
-            "market_cap": 10759546880,
+            "market_cap": 11196340224,
             "revenue_growth": 1.871,
             "revenue_acceleration": -0.6889636744720359,
             "operating_margin": -3.93346,
@@ -557,12 +557,12 @@
             "fcf": 10
           },
           "metrics": {
-            "market_cap": 4675906048,
+            "market_cap": 4845476864,
             "revenue_growth": 0.083,
             "revenue_acceleration": 0.02378070882771882,
             "operating_margin": 0.19003001,
             "fcf": 217969376,
-            "trailing_pe": 27.748426,
+            "trailing_pe": 29.688313,
             "employees": 975
           },
           "sector": "Communication Services",
@@ -585,7 +585,7 @@
             "fcf": 0
           },
           "metrics": {
-            "market_cap": 1608910080,
+            "market_cap": 1716504576,
             "revenue_growth": 0.054,
             "revenue_acceleration": -0.11882386992063057,
             "operating_margin": -0.3795,
@@ -613,7 +613,7 @@
             "fcf": 0
           },
           "metrics": {
-            "market_cap": 34240823296,
+            "market_cap": 37639331840,
             "revenue_growth": 0.727,
             "revenue_acceleration": -0.003047969954803109,
             "operating_margin": -0.27635,
@@ -636,46 +636,18 @@
           "theme": "gene_therapy_crispr",
           "theme_label": "🧬 유전자치료·CRISPR",
           "theme_thesis": "단발 치료로 난치병 정복. 단일 약물 승인 시 20-100x. 임상 실패 시 -80%. 분산 필수.",
-          "ticker": "CRSP",
-          "name": "CRISPR Therapeutics",
-          "score": 65,
-          "breakdown": {
-            "cap": 35,
-            "revenue_growth": 30,
-            "acceleration": 0,
-            "margin": 0,
-            "fcf": 0
-          },
-          "metrics": {
-            "market_cap": 4109924352,
-            "revenue_growth": 13.251,
-            "revenue_acceleration": -8.7677,
-            "operating_margin": -20.585491,
-            "fcf": -215401248,
-            "trailing_pe": null,
-            "employees": null
-          },
-          "sector": "Healthcare",
-          "industry": "Biotechnology",
-          "summary": "CRISPR Therapeutics AG, a gene editing company, focuses on developing gene-based medicines for serious human diseases using its Clustered Regularly Interspaced Short Palindromic Repeats (CRISPR)/CRISPR-associated protein 9 (Cas9) platform. The company's CRISPR/Cas9 is a technology for gene editing which is the process of precisely altering specific sequences of genomic DNA. It has a portfolio of t",
-          "website": "https://www.crisprtx.com"
-        },
-        {
-          "theme": "gene_therapy_crispr",
-          "theme_label": "🧬 유전자치료·CRISPR",
-          "theme_thesis": "단발 치료로 난치병 정복. 단일 약물 승인 시 20-100x. 임상 실패 시 -80%. 분산 필수.",
           "ticker": "PRME",
           "name": "Prime Medicine",
-          "score": 65,
+          "score": 80,
           "breakdown": {
-            "cap": 20,
+            "cap": 35,
             "revenue_growth": 30,
             "acceleration": 15,
             "margin": 0,
             "fcf": 0
           },
           "metrics": {
-            "market_cap": 920960448,
+            "market_cap": 1077055360,
             "revenue_growth": 2.439,
             "revenue_acceleration": 2.632882500221073,
             "operating_margin": -25.842371,
@@ -692,6 +664,34 @@
           "theme": "gene_therapy_crispr",
           "theme_label": "🧬 유전자치료·CRISPR",
           "theme_thesis": "단발 치료로 난치병 정복. 단일 약물 승인 시 20-100x. 임상 실패 시 -80%. 분산 필수.",
+          "ticker": "CRSP",
+          "name": "CRISPR Therapeutics",
+          "score": 65,
+          "breakdown": {
+            "cap": 35,
+            "revenue_growth": 30,
+            "acceleration": 0,
+            "margin": 0,
+            "fcf": 0
+          },
+          "metrics": {
+            "market_cap": 4484347904,
+            "revenue_growth": 13.251,
+            "revenue_acceleration": -8.7677,
+            "operating_margin": -20.585491,
+            "fcf": -215401248,
+            "trailing_pe": null,
+            "employees": null
+          },
+          "sector": "Healthcare",
+          "industry": "Biotechnology",
+          "summary": "CRISPR Therapeutics AG, a gene editing company, focuses on developing gene-based medicines for serious human diseases using its Clustered Regularly Interspaced Short Palindromic Repeats (CRISPR)/CRISPR-associated protein 9 (Cas9) platform. The company's CRISPR/Cas9 is a technology for gene editing which is the process of precisely altering specific sequences of genomic DNA. It has a portfolio of t",
+          "website": "https://www.crisprtx.com"
+        },
+        {
+          "theme": "gene_therapy_crispr",
+          "theme_label": "🧬 유전자치료·CRISPR",
+          "theme_thesis": "단발 치료로 난치병 정복. 단일 약물 승인 시 20-100x. 임상 실패 시 -80%. 분산 필수.",
           "ticker": "NTLA",
           "name": "Intellia Therapeutics",
           "score": 35,
@@ -703,7 +703,7 @@
             "fcf": 0
           },
           "metrics": {
-            "market_cap": 1448499840,
+            "market_cap": 1559383040,
             "revenue_growth": -0.48,
             "revenue_acceleration": -0.009035694717200192,
             "operating_margin": -8.26003,
@@ -731,7 +731,7 @@
             "fcf": 0
           },
           "metrics": {
-            "market_cap": 2488035584,
+            "market_cap": 2874074112,
             "revenue_growth": -0.968,
             "revenue_acceleration": -3.3934083671591346,
             "operating_margin": -2.6767898,
@@ -759,7 +759,7 @@
             "fcf": 0
           },
           "metrics": {
-            "market_cap": 280898336,
+            "market_cap": 294788896,
             "revenue_growth": 0.374,
             "revenue_acceleration": -1.6597088739754224,
             "operating_margin": -1.6696601,
@@ -793,7 +793,7 @@
             "fcf": 0
           },
           "metrics": {
-            "market_cap": 4005472000,
+            "market_cap": 4389313536,
             "revenue_growth": null,
             "revenue_acceleration": null,
             "operating_margin": 0.0,
@@ -821,7 +821,7 @@
             "fcf": 0
           },
           "metrics": {
-            "market_cap": 299667744,
+            "market_cap": 332747968,
             "revenue_growth": null,
             "revenue_acceleration": -5.2,
             "operating_margin": -4368.4233,
@@ -911,7 +911,7 @@
             "fcf": 0
           },
           "metrics": {
-            "market_cap": 276222752,
+            "market_cap": 250725264,
             "revenue_growth": 0.382,
             "revenue_acceleration": 0.13265617489800707,
             "operating_margin": -4.36121,
@@ -939,7 +939,7 @@
             "fcf": 0
           },
           "metrics": {
-            "market_cap": 1866176512,
+            "market_cap": 1990588288,
             "revenue_growth": null,
             "revenue_acceleration": null,
             "operating_margin": 0.0,
@@ -967,7 +967,7 @@
             "fcf": 10
           },
           "metrics": {
-            "market_cap": 6957702,
+            "market_cap": 15258546,
             "revenue_growth": -0.041,
             "revenue_acceleration": 0.08635248730020811,
             "operating_margin": -0.13223,
@@ -995,7 +995,7 @@
             "fcf": 0
           },
           "metrics": {
-            "market_cap": 327739296,
+            "market_cap": 398787712,
             "revenue_growth": -0.935,
             "revenue_acceleration": -1.2369625526494203,
             "operating_margin": -28.95566,
@@ -1029,12 +1029,12 @@
             "fcf": 10
           },
           "metrics": {
-            "market_cap": 4054201344,
+            "market_cap": 4373661184,
             "revenue_growth": 0.393,
             "revenue_acceleration": -0.04056164443828783,
             "operating_margin": 0.01574,
             "fcf": 130446872,
-            "trailing_pe": 32.556965,
+            "trailing_pe": 35.122364,
             "employees": 761
           },
           "sector": "Healthcare",
@@ -1057,7 +1057,7 @@
             "fcf": 0
           },
           "metrics": {
-            "market_cap": 7491473920,
+            "market_cap": 7505110016,
             "revenue_growth": 0.279,
             "revenue_acceleration": 0.008437684276241725,
             "operating_margin": -0.28785,
@@ -1085,7 +1085,7 @@
             "fcf": 10
           },
           "metrics": {
-            "market_cap": 497553504,
+            "market_cap": 538233984,
             "revenue_growth": 0.055,
             "revenue_acceleration": 0.02547152205374916,
             "operating_margin": -3.32992,
@@ -1113,7 +1113,7 @@
             "fcf": 0
           },
           "metrics": {
-            "market_cap": 483535776,
+            "market_cap": 471220512,
             "revenue_growth": -0.057,
             "revenue_acceleration": 0.45654755174798445,
             "operating_margin": -2.02481,
@@ -1147,12 +1147,12 @@
             "fcf": 0
           },
           "metrics": {
-            "market_cap": 7492786688,
+            "market_cap": 7585348608,
             "revenue_growth": 0.346,
             "revenue_acceleration": 0.07399036271327224,
             "operating_margin": 0.11323,
             "fcf": -109000000,
-            "trailing_pe": 58.933056,
+            "trailing_pe": 59.661083,
             "employees": 13200
           },
           "sector": "Industrials",
@@ -1175,12 +1175,12 @@
             "fcf": 10
           },
           "metrics": {
-            "market_cap": 68814151680,
+            "market_cap": 73754468352,
             "revenue_growth": 0.612,
             "revenue_acceleration": 0.23980136723636347,
             "operating_margin": 0.21107,
             "fcf": 2962249984,
-            "trailing_pe": 33.40374,
+            "trailing_pe": 35.80187,
             "employees": 34000
           },
           "sector": "Industrials",
@@ -1203,12 +1203,12 @@
             "fcf": 10
           },
           "metrics": {
-            "market_cap": 87483154432,
+            "market_cap": 98670927872,
             "revenue_growth": 0.574,
             "revenue_acceleration": 0.17538254731053143,
             "operating_margin": 0.07066,
             "fcf": 3141412864,
-            "trailing_pe": 52.542984,
+            "trailing_pe": 51.972218,
             "employees": 69500
           },
           "sector": "Industrials",
@@ -1231,7 +1231,7 @@
             "fcf": 0
           },
           "metrics": {
-            "market_cap": 1429852928,
+            "market_cap": 1686636160,
             "revenue_growth": null,
             "revenue_acceleration": 0.49548763900321285,
             "operating_margin": -0.28285,
@@ -1259,12 +1259,12 @@
             "fcf": 0
           },
           "metrics": {
-            "market_cap": 48197955584,
+            "market_cap": 63716974592,
             "revenue_growth": 1.381,
             "revenue_acceleration": -0.1341669016077542,
             "operating_margin": 0.14333999,
             "fcf": -1706500,
-            "trailing_pe": 98.8,
+            "trailing_pe": 130.61212,
             "employees": 2214
           },
           "sector": "Industrials",
@@ -1293,13 +1293,13 @@
             "fcf": 10
           },
           "metrics": {
-            "market_cap": 8802162688,
-            "revenue_growth": 0.206,
+            "market_cap": 11063170048,
+            "revenue_growth": 0.215,
             "revenue_acceleration": 0.00983886597653491,
-            "operating_margin": -0.26049998,
-            "fcf": 296880640,
+            "operating_margin": -0.22288,
+            "fcf": 300426752,
             "trailing_pe": null,
-            "employees": 2800
+            "employees": 2900
           },
           "sector": "Technology",
           "industry": "Software - Infrastructure",
@@ -1321,7 +1321,7 @@
             "fcf": 0
           },
           "metrics": {
-            "market_cap": 239544208,
+            "market_cap": 416265696,
             "revenue_growth": 8.299,
             "revenue_acceleration": null,
             "operating_margin": -46.17127,
