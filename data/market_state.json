@@ -1,7 +1,8 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "KOSPI_crossed": [],
   "KOSDAQ_crossed": [
-    1.0
+    1.0,
+    2.0
   ]
 }
